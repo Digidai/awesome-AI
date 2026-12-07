@@ -390,6 +390,8 @@
 | **Beatoven.ai**     | AI配乐生成，视频/播客专用    | 🌍   | 💳        | [beatoven.ai](https://www.beatoven.ai/)         |
 | **Mureka** 🇨🇳🆕   | 国产AI音乐创作，高质量歌曲生成  | 🇨🇳 | 💰        | [mureka.ai](https://mureka.ai/)                 |
 | **Stable Audio** 🆕 | Stability AI音频生成  | 🌍   | 💳        | [stableaudio.com](https://www.stableaudio.com/) |
+| **Name in Tune** | 将姓名与回忆制作成英文歌曲礼物，歌词可编辑，含私密礼物页 | 网页 | 💎 $9起/次；限量预览 | [nameintune.com](https://nameintune.com/) |
+
 
 ### 语音合成与克隆
 

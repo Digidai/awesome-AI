@@ -390,6 +390,8 @@ English | [中文](README.md)
 | **Beatoven.ai**              | AI soundtrack generation for video/podcasts         | 🌍     | 💳         | [beatoven.ai](https://www.beatoven.ai/)         |
 | **Mureka** 🇨🇳🆕            | Chinese AI music creation, high-quality songs       | 🇨🇳   | 💰         | [mureka.ai](https://mureka.ai/)                 |
 | **Stable Audio** 🆕          | Stability AI audio generation                       | 🌍     | 💳         | [stableaudio.com](https://www.stableaudio.com/) |
+| **Name in Tune** | Personalized English song gifts with editable lyrics and private sharing | Web | 💎 From $9/pack; limited previews | [nameintune.com](https://nameintune.com/) |
+
 
 ### Voice Synthesis & Cloning
 
