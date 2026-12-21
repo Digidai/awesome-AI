@@ -1111,6 +1111,7 @@
 | **Promethean AI** 🔥 | 世界构建自动化        | 🌍💳 | [prometheanai.com](https://www.prometheanai.com/) |
 | **3D AI Studio**     | AI生成3D模型/纹理/地形 | 🌍💳 | [3daistudio.com][3daistudio-com]                  |
 | **Houdini AI** 🏢    | 程序化游戏环境        | 🌍💳 | [sidefx.com](https://www.sidefx.com/)             |
+| **Seele AI** | 文本或图片生成 3D 游戏资产，可设置面数 | 🌍💳 | [seeles.ai](https://www.seeles.ai/3d-generator) |
 | **Scenario**         | AI游戏资产生成       | 🌍💳 | [scenario.com](https://www.scenario.com/)         |
 
 ### 引擎AI功能
