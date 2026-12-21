@@ -224,6 +224,7 @@
 | **AutoGPT** 🌟     | 自主 AI 先驱            | 递归执行，持久记忆，工具访问       | [agpt.co](https://agpt.co/)                                                  |
 | **BabyAGI** 🌟     | 轻量级任务规划             | 任务生成、优先级排序、自动执行      | [github.com/yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) |
 | **SuperAGI** 🌟    | 生产级框架               | 图形界面，多工具支持，企业级       | [superagi.com](https://superagi.com/)                                        |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | - | [remyndai.com](https://remyndai.com) |
 
 ### 无代码 Agent 平台
 
