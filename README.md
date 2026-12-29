@@ -356,6 +356,7 @@
 | **Tabnine** 🏢           | 企业级，支持私有部署                     | 🌍  | 💳          | [tabnine.com](https://www.tabnine.com/)                               |
 | **Amazon CodeWhisperer** | AWS 生态整合                       | 🌍  | 💰          | [aws.amazon.com/codewhisperer](https://aws.amazon.com/codewhisperer/) |
 | **Replit AI**            | 在线IDE+AI                       | 🌍  | 💳          | [replit.com](https://replit.com/)                                     |
+| **DSH Explore** | 在 DeepSeek Harness 中试玩网页原型，参考支持改编的作品起草提示词 | 🌍 | 💰 | [dshapp.ai](https://dshapp.ai/plugin) |
 
 ### 国产编程助手 🇨🇳
 
